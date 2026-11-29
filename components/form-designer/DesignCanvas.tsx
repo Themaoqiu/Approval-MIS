@@ -14,6 +14,7 @@ interface DesignCanvasProps {
   onReorder: (startIndex: number, endIndex: number) => void;
 }
 
+
 export function DesignCanvas({
   fields,
   selectedFieldId,
